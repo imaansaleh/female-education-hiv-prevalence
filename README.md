@@ -29,7 +29,7 @@ The original dataset used in this analysis is available here: [wbdata.csv](wbdat
 
 Female secondary school enrolment was lagged by five years to account for the potential delay in the relationship between education and HIV prevalence. For example, enrolment in 2010 was matched with HIV prevalence and control variables measured in 2015.
 
-A series of ordinary least squares (OLS) regressions was estimated, progressively introducing control variables to examine changes in the education coefficient.
+A series of ordinary least squares (OLS) regressions were estimated, progressively introducing control variables to examine changes in the education coefficient.
 
 Due to limited condom-use data, alternative model specifications and sample restrictions were explored. The final analysis incorporates political stability, government health expenditure, a linear time trend and country fixed effects.
 

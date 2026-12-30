@@ -2,9 +2,11 @@
 
 ## Research Question
 Is female secondary school enrolment associated with lower HIV prevalence among women aged 15–24 in emerging and developing economies?
+
 This research examines the relationship using World Bank data and econometric analysis in R.
 
 **Authors:** Gemma Iezzi, Annie McDougall, Kavya Nalan and Imaan Saleh
+
 University of Toronto | Munk School of Global Affairs & Public Policy
 
 ## Data and Variables

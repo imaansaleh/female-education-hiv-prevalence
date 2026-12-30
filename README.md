@@ -7,7 +7,7 @@ This research examines the relationship using World Bank data and econometric an
 
 **Authors:** Gemma Iezzi, Annie McDougall, Kavya Nalan and Imaan Saleh
 
-**Data preparation, econometric analysis, and R implementation:** Imaan Saleh
+**Statistical analysis and R implementation:** Imaan Saleh
 
 University of Toronto | Munk School of Global Affairs & Public Policy
 

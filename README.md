@@ -6,7 +6,7 @@ Is female secondary school enrolment associated with lower HIV prevalence among 
 This research examines the relationship using World Bank data and econometric analysis in R.
 
 **Authors:** Gemma Iezzi, Annie McDougall, Kavya Nalan and Imaan Saleh
-
+**Data preparation, econometric analysis and R implementation:** Imaan Saleh
 University of Toronto | Munk School of Global Affairs & Public Policy
 
 ## Data and Variables

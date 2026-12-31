@@ -27,13 +27,19 @@ The original dataset used in this analysis is available here: [wbdata.csv](wbdat
 
 ## Methodology
 
+The primary explanatory variable is female secondary school net enrolment, while the outcome variable is HIV prevalence among women aged 15–24.
+
 Female secondary school enrolment was lagged by five years to account for the potential delay in the relationship between education and HIV prevalence. For example, enrolment in 2010 was matched with HIV prevalence and control variables measured in 2015.
 
-A series of ordinary least squares (OLS) regressions were estimated, progressively introducing control variables to examine changes in the education coefficient.
+A series of ordinary least squares (OLS) regressions were estimated, progressively introducing control variables to examine how accounting for other factors changes the relationship between female education and HIV prevalence.
 
-Due to limited condom-use data, alternative model specifications and sample restrictions were explored. The final analysis incorporates political stability, government health expenditure, a linear time trend and country fixed effects.
+The initial regression model included female condom use, male condom use, political stability, and government health expenditure as control variables. However, limited availability of condom-use data substantially restricted the sample. To increase the sample size, the regressions were re-estimated by first removing male condom use and then female condom use, allowing more countries and years to be included.
 
-Standard errors were clustered by country to account for potential correlation between observations from the same country across years.
+The final analysis retains political stability and government health expenditure as control variables. Since education levels may generally increase while HIV prevalence decreases over time, a linear time trend was introduced to account for these broader trends.
+
+Country fixed effects were also included to account for differences between countries, such as geography and historical conditions. This allows the analysis to focus on how changes in education within the same country are associated with changes in HIV prevalence over time, rather than simply comparing countries with different characteristics. :codex-annotation
+
+Additionally, country-clustered standard errors were used, meaning that observations from the same country across different years were not assumed to be independent of one another.
 
 ## Sample Selection and Expansion
 

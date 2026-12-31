@@ -1,7 +1,7 @@
 # Education’s Impact on Women’s HIV Rates
 
 ## Research Question
-Is female secondary school enrolment associated with lower HIV prevalence among women aged 15–24 in emerging and developing economies?
+Is female secondary school enrolment associated with lower HIV prevalence among women aged 15-24 in emerging and developing economies?
 
 This research examines the relationship using World Bank data and econometric analysis in R.
 

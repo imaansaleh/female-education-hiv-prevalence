@@ -70,7 +70,7 @@ In Model 5, after accounting for female condom use, political stability, governm
 
 To distinguish the effect of removing female condom use from the effect of expanding the sample, three regression specifications were compared.
 
-The education coefficient was −0.076 in the restricted sample without condom use, −0.096 with condom use, and −0.049 in the expanded sample of 1,105 observations.
+The education coefficient was -0.076 in the restricted sample without condom use, −0.096 with condom use, and −0.049 in the expanded sample of 1,105 observations.
 
 Although the negative association became weaker in the expanded sample, it remained statistically significant at the 1% level.
 

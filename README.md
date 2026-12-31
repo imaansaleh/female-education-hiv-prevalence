@@ -37,15 +37,15 @@ The initial regression model included female condom use, male condom use, politi
 
 The final analysis retains political stability and government health expenditure as control variables. Since education levels may generally increase while HIV prevalence decreases over time, a linear time trend was introduced to account for these broader trends.
 
-Country fixed effects were also included to account for differences between countries, such as geography and historical conditions. This allows the analysis to focus on how changes in education within the same country are associated with changes in HIV prevalence over time, rather than simply comparing countries with different characteristics. :codex-annotation
+Country fixed effects were also included to account for differences between countries, such as geography and historical conditions. This allows the analysis to focus on how changes in education within the same country are associated with changes in HIV prevalence over time, rather than simply comparing countries with different characteristics.
 
 Additionally, country-clustered standard errors were used, meaning that observations from the same country across different years were not assumed to be independent of one another.
 
 ## Sample Selection and Expansion
 
-Limited availability of condom-use data initially restricted the analysis to 27 country-year observations across 22 economies. Removing male condom use increased the sample to 42 observations across 29 economies.
+Limited availability of condom-use data initially restricted the analysis to 27 country-year observations across 22 countries. Removing male condom use increased the sample to 42 observations across 29 countries.
 
-Removing the female condom-use requirement further expanded the sample to 1,482 observations across 134 economies.
+Removing female condom-use further expanded the sample to 1,482 observations across 134 economies.
 
 Using the IMF classification of advanced economies, the analysis was then restricted to emerging and developing economies, resulting in a final sample of 1,105 observations across 110 economies from 2000 to 2023.
 
